@@ -7,8 +7,8 @@ Nama | Tugas
 --- | ---
 Bagas | Integrasi materi, quiz, Debugging, Laporan proposal
 Pitri | Integrasi materi, quiz, Video Editing,
-Andri | web design, Logo, poster
-Alif(Penaggung jawwab) | web design, routing, debugging, dan mempersiapkan hosting
+Andri | web design, Logo, poster, power point
+Alif(Penaggung jawwab) | web design, routing, debugging, dan mempersiapkan hosting(Netlify)
 Khoirul | Tidak dapat bergabung(Kontribusi) karena suatu kendala
 
 
