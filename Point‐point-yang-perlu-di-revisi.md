@@ -1,0 +1,29 @@
+# Point-point yang perlu di revisi
+
+### Ruang Lingkup
+- Dibuat point-point saja
+- Untuk penjadwalan bisa dibuatkan grafis
+
+### Tujuan
+- Tujuan Umum ( Formalitas )
+- TUjuan Khusus ( Pribadi )
+
+### Pengujian
+
+
+### Latar belakang
+- Kenapa FPC
+- Kenapa Github
+- Untuk setiap kata ilmiah, gunakan tipe huruf italic
+
+### Tinjauan Pustaka ( Capslok ) | Penanggung jawab
+- Revisi, jelaskan konsep-konsep yang dipakai.
+
+### Metodologi
+- atur agar penjelasan setiap point waterfall bersamaan dengan deskriptif
+
+### Hasil analisis 
+- kebutuhan apa saja
+
+### Hasil testing
+- Berdasarkan testing <metode testing> adalah
