@@ -9,7 +9,7 @@
 - TUjuan Khusus ( Pribadi )
 
 ### Pengujian
-Bagaimana cara melakukan pengujian aplikasi
+Bagaimana cara melakukan pengujian aplikasi ( penggujian White box atau black box )
 
 ### Latar belakang
 - Kenapa FPC
