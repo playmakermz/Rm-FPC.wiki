@@ -15,6 +15,12 @@ Tidak Aktif | Khoirul | Tidak dapat bergabung(Kontribusi) karena suatu kendala |
 
 ![image](https://github.com/user-attachments/assets/8816cd17-e2c4-47f3-a4ee-cbde0fd15101)
 
+**Breakdown Kepemilikian akun**
+- _Playmakermz dan sahabatPlay_ adalah kepemilikan MUHAMMAD ALIF ANGGA ANSORI 
+- _Mynando-io_ adalah kepemilikan VERNANDO BAGAS ALFANDI
+- _pitri-bn_ adalah kepemilikan PITRI MARIANI BANJARNAHOR
+- _Ndree2308_ adalah kepemilikan MUHAMMAD ANDRI
+
 
 Dokumen tambahan:
 
