@@ -1,5 +1,8 @@
 # Point-point yang perlu di revisi
 
+### Format
+harus tipe bab dan bab
+
 ### Ruang Lingkup
 - Dibuat point-point saja
 - Untuk penjadwalan bisa dibuatkan grafis
