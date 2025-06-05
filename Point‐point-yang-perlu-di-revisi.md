@@ -22,7 +22,7 @@ Bagaimana cara melakukan pengujian aplikasi
 ### Metodologi
 - atur agar penjelasan setiap point waterfall bersamaan dengan deskriptif
 
-### Hasil analisis 
+### Hasil analisis ( bab 4 )
 - kebutuhan apa saja
 
 ### Hasil testing
