@@ -19,3 +19,6 @@ Video: https://youtu.be/UzuR7GesQ30?si=Xaj2Nx72hVrYohOT
 Power Point: https://docs.google.com/presentation/d/1zzCAt0lutRZvligjUwRcjNMe-8tFyjLCI7X30bMft9I/edit?usp=sharing 
 
 Poster: https://drive.google.com/file/d/1jspgVVQ2Ph7q7cNbVlCKklfsFiLpnBC5/view?usp=sharing
+
+Proposal:
+
