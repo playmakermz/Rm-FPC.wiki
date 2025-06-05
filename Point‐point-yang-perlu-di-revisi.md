@@ -30,3 +30,11 @@ Bagaimana cara melakukan pengujian aplikasi ( penggujian White box atau black bo
 
 ### Hasil testing
 - Berdasarkan testing <metode testing> adalah
+
+
+# Pembagian TUgas
+
+Nama | Tugas 
+--- | ---
+ALif | Tujuan Khusus, Pengujian, Tinjauan pustaka, Hasil testing
+Bagas | Format, Ruang lingkup, tujuan, latar belakang, metodologi, hasil analisis
