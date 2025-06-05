@@ -11,6 +11,10 @@ Aktif |Andri | web design, | Logo, poster, power point
 Aktif | Alif(Penaggung jawwab) | web design, routing, debugging, build and deploy | 
 Tidak Aktif | Khoirul | Tidak dapat bergabung(Kontribusi) karena suatu kendala | 
 
+## Bukti Keanggotaan aktif
+
+![image](https://github.com/user-attachments/assets/8816cd17-e2c4-47f3-a4ee-cbde0fd15101)
+
 
 Dokumen tambahan:
 
