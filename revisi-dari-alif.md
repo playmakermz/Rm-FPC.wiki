@@ -13,6 +13,16 @@ https://docs.google.com/spreadsheets/d/1Yhiz8l3ZHD-qpOgi2ILn_3B8zs81UHiwat38fqy1
 
 ## Tinjau pustaka
 
+- freecodecamp
+- w3school
+- front-end
+- back-end
+- vue js
+- waterfall
+- github
+
+
+
 ## Tujuan khusus
 
 ## Pengujian
