@@ -28,7 +28,8 @@ Berdasarkan hasil pengamatan oleh Kurniawan, H., Kom, M., Syafa'at, F., Kom, S.,
 1. Fungsi dari Freecodecamp
 a) Pembelajaran berbasis praktik: Sifat interaktif freecodecamp adalah untuk meningkatkan efektivitas pembelajkaran. Yaitu dengan langsung mengarahkan pengguna untuk mempraktikan code yang telah mereka pelajari melalui dashboard yang disediakan atau menggunakan komputer mereka sendiri.
 b) Membangun komunitas belajar: Prinsip keterbukaan pada Freecodecamp menyediakan peluang yang besar kepada komunitas pengguna untuk berkontribusi pada pengembangan pembelajaran pada Freecodecamp. Dengan adannya komunitas memungkinkan pengguna untuk saling membantu, tanya jawab, berbagi pengetahuan, kontribusi, dan aktivitas komunitas lainnya dari seluruh dunia.
-c)
+c) Peningkatan Keterampilan dan karir: Freecodecamp juga berfungsi untuk membantu pengguna yanng ingin belajar naik ke jejang karir yang lebih tinggi. Kurikulum yang teruji oleh komunitas freecodecamp dari seluruh dunia dan juga menyediakan sertifikasi gratis untuk pengguna yang telah meyelesaikan pembelajar adalah cara Freecodecamp untuk membantu pengguna berjalan naik ke jenjang karir yang lebih tinggi.
+
 
 ```
 - w3school
