@@ -37,24 +37,29 @@ Kedua, melanjutkan visi proyek pendahulu bernama "Warkop Website"—sebuah repos
 
 ## Pengujian
 
-Pada pengujian sistem Free Programming Course(FPC) dengan Vue.js kami menggunakan pendekatan pengujian Black Box. Dimana fokus kami pada waktu yang singkat ini adalah membuat aplikasi website yang dapat dijalankan tanpa ada kendala dan pengujian yang lebih lanjut akan dilakukan oleh pihak Netlify sebagai penyedia layanan hosting. Secara garis besar mengenai pengujian netlify build and deploy, Netlify sebagai penyedia layanan hosting melakukan analisis terhadap setiap baris code yang ada didalam proyek. Tujuan analisis tersebut adalah untuk mencari baris code atau logika yang mungkin akan mengakibatkan bug atau error. Sebagai contoh adalah, image file yang tidak tersedia didalam directory proyek, tetapi ada didalam source code. Jika kita jalankan pada tahap testing maka tidak akan terjadi error, akan tetapi disaat kita melakukan build and deploy ini akan menjadi masalah serius. 
+Pada pengujian sistem Free Programming Course (FPC) dengan Vue.js, kami menggunakan pendekatan pengujian Black Box. Fokus kami dalam waktu singkat ini adalah membuat aplikasi website yang dapat dijalankan tanpa kendala, sementara pengujian lebih lanjut akan dilakukan oleh Netlify sebagai penyedia layanan hosting.
+
+Secara garis besar tentang pengujian Netlify Build and Deploy: Netlify menganalisis setiap baris kode dalam proyek untuk mendeteksi potensi bug atau error. Contohnya, ketika file gambar tidak tersedia di direktori proyek tetapi tercantum dalam source code. Jika dijalankan pada tahap pengujian, error tidak muncul; namun saat build and deploy, hal ini akan menjadi masalah serius.
 
 Langkah pengujian kami:
+Pengujian dilakukan pada halaman Quiz di platform FPC—bagian inti proyek dengan algoritma paling rumit (terdapat ±634 baris kode). Kode dapat dilihat pada:
+https://github.com/playmakermz/Rm-FPC/blob/main/src/Quiz/Template.vue.
 
-Penggujian ini dilakukan didalam halaman Quiz pada platfrom Free Programming Course. Halaman Quiz ini adalah bagian inti dari proyek, dan juga yang memiliki urutan algoritma paling rumit didalam proyek. Terdapat setidaknya 634 baris pada algoritma halaman quiz, dapat di telusuri disini: https://github.com/playmakermz/Rm-FPC/blob/main/src/Quiz/Template.vue.
+pengujian Black Box kami:
 
-Pengujian black box, Misalkan kita memilih opsi jawaban A pada Quiz bertema "LaTex" yang tertulis `\start{document}` pada soal "Perintah apa yang digunakan untuk memulai isi utama dokumen dalam LaTex?". Menghasilkan keluaran berita bahwasannya jawaban kita salah pada bagian bawah quiz.
+- Memilih opsi jawaban A (\start{document}) pada quiz bertema LaTeX untuk soal:
+"Perintah apa yang digunakan untuk memulai isi utama dokumen dalam LaTeX?"
+→ Keluaran: "Jawaban Salah" di bagian bawah quiz.
 
-Maka kita dapat mengetuk tombol "Try Again" pada bagian bawah untuk memulai kembali sesi Quiz tersebut. Percobaan kedua kita akan pilih opsi jawaban B tertulis `\begin{document}`, yang menghasilkan keluaran berita bahwasannya jawaban kita benar.
+- Mengetuk tombol "Try Again" untuk memulai ulang sesi quiz.
 
-Kita bisa tuliskan alur diatas melalui tabel sebagai berikut.
-Ketentuan:
-- Jika Opsi jawaban yang diambil tidak tepat berdasarkan soal yang tersedia, maka akan mengeluarkan berita "Jawaban Salah"
-- Jika opsi jawaban yang diambil tepat dan sesuai berdasarkan soal yang tersedia, maka akan mengeluarkan berita "Jawaban benar"
+- Memilih opsi jawaban B (\begin{document})
+→ Keluaran: "Jawaban Benar".
 
-Soal | ... | ...
+Alur di atas dapat dirangkum dalam tabel berikut:
+
+Opsi Jawaban | Benar | Salah
 --- | --- | ---
-Opsi jawaban | Benar | Salah 
-Hasil | Jawaban Benar, maka Berita mengeluarkan informasi "Jawaban Benar" | Jawaban Salah, maka Berita mengeluarkan informasi "Jawaban Salah"
+Hasil | Jika Opsi jawaban benar, Maka keluaran adalah "Jawaban Benar" | Jika Opsi jawaban Salah, Maka Keluaran adalah "Jawaban Salah"
 
 ## hasil testing
