@@ -41,7 +41,20 @@ Pada pengujian sistem Free Programming Course(FPC) dengan Vue.js kami menggunaka
 
 Langkah pengujian kami:
 
-a. Uji Fungsi Normal
-- 
+Penggujian ini dilakukan didalam halaman Quiz pada platfrom Free Programming Course. Halaman Quiz ini adalah bagian inti dari proyek, dan juga yang memiliki urutan algoritma paling rumit didalam proyek. Terdapat setidaknya 634 baris pada algoritma halaman quiz, dapat di telusuri disini: https://github.com/playmakermz/Rm-FPC/blob/main/src/Quiz/Template.vue.
+
+Pengujian black box, Misalkan kita memilih opsi jawaban A pada Quiz bertema "LaTex" yang tertulis `\start{document}` pada soal "Perintah apa yang digunakan untuk memulai isi utama dokumen dalam LaTex?". Menghasilkan keluaran berita bahwasannya jawaban kita salah pada bagian bawah quiz.
+
+Maka kita dapat mengetuk tombol "Try Again" pada bagian bawah untuk memulai kembali sesi Quiz tersebut. Percobaan kedua kita akan pilih opsi jawaban B tertulis `\begin{document}`, yang menghasilkan keluaran berita bahwasannya jawaban kita benar.
+
+Kita bisa tuliskan alur diatas melalui tabel sebagai berikut.
+Ketentuan:
+- Jika Opsi jawaban yang diambil tidak tepat berdasarkan soal yang tersedia, maka akan mengeluarkan berita "Jawaban Salah"
+- Jika opsi jawaban yang diambil tepat dan sesuai berdasarkan soal yang tersedia, maka akan mengeluarkan berita "Jawaban benar"
+
+Soal | ... | ...
+--- | --- | ---
+Opsi jawaban | Benar | Salah 
+Hasil | Jawaban Benar, maka Berita mengeluarkan informasi "Jawaban Benar" | Jawaban Salah, maka Berita mengeluarkan informasi "Jawaban Salah"
 
 ## hasil testing
