@@ -21,9 +21,19 @@ PDF: https://drive.google.com/file/d/1VvtaULOpqAFMktf27fDOoyvYqg5owzhn/view?usp=
 
 ## Tujuan khusus
 
-Terdapat dua tujuan khusus yang menjadi dasar pembuatan dan pengembangan proyek Free Programming Course(FPC). Pertama, adalah tujuan untuk menyajikkan proyek yang strategis dan bisa benar-benar bermanfaat kepada masyarakat dalam jangka panjang. Proyek ini adalah sebuah realisasi kecil dari keinginan cita-cita bangsa yaitu "Mencerdaskan kehidupan bagsa" yang dimana semua warga indonesia berhak untuk terlibat dan berkontribusi didalam mencapai cita-cita bangsa. Proyek ini akan menggunakan resource seminim mungkin agar benar-benar tidak ada pengeluaran biaya apapun didalam pengerjaan dan tahap maintenance proyek. Pertimbangan yang kami buat adalah sebagai berikut: tidak ada database yang akan memakan biaya per bulan, mencari layanan penyedia hosting gratis yaitu Netlify. Netlify disini tidak hanya menyediakan hosting, tetapi mereka juga menyediakan layanan keamanan *HTTPS* dan Domain Name System(DNS).
+Terdapat dua tujuan khusus yang menjadi dasar pembuatan dan pengembangan proyek Free Programming Course (FPC).
+Pertama, menyajikan proyek strategis yang benar-benar bermanfaat bagi masyarakat dalam jangka panjang. Proyek ini merupakan realisasi kecil dari cita-cita bangsa, "Mencerdaskan kehidupan bangsa", di mana setiap warga Indonesia berhak terlibat dan berkontribusi mencapainya. Proyek ini dirancang menggunakan sumber daya seminimal mungkin sehingga tidak memerlukan biaya dalam pengerjaan maupun pemeliharaan. Pertimbangan teknisnya meliputi:
 
-Kedua, melanjutkan ide dan keinginan dari proyek sebelumnya yang bernama "Warkop Website". "Warkop Website" adalah sebuah repository pembelajaran yang tersimpan didalam platfrom github. Repository ini menyediakan banyak sekali materi pembelajar yang dapat menuntung pengguna untuk belajar bahasa pemrograman dan membantu mereka agar bisa membuat program website mereka sendiri. Repository "warkop website" ini adalah sumber materi gratis yang bisa diakses melalui web browser seperti chrome, firefox, dan lain-lain. Kelanjutan ide dan keinginan proyek "warkop website" adalah untuk menyediakan  platfrom pembelajaran secara online, interaktif, dan yang paling penting adalah gratis. Ide dan keinginan dari proyek "warkop website" kami wujudkan pada proyek saat ini, FPC sebagai proyek yang memikul harapan tersebut akan memberikan kesempatan dan kemudahan pembelajaran daripada proyek sebelumnya, dengan cara penambahan fungsi 'QUIZ' dan 'DNS' resmi yang dapat diakses dari seluruh dunia dengan nama [rm-fpc.netlify.app](rm-fpc.netlify.app). 
+- Tidak menggunakan database berbayar
+
+- Memanfaatkan layanan hosting gratis Netlify yang menyediakan fitur lengkap:
+Hosting, keamanan HTTPS, dan pengelolaan Domain Name System (DNS).
+
+Kedua, melanjutkan visi proyek pendahulu bernama "Warkop Website"—sebuah repositori pembelajaran di GitHub berisi materi lengkap untuk memandu pengguna mempelajari pemrograman hingga mampu membuat website sendiri. Sebagai sumber materi gratis yang dapat diakses melalui browser (Chrome, Firefox, dll.), "Warkop Website" menjadi fondasi bagi pengembangan FPC. Proyek baru ini mewujudkan kelanjutan idenya dengan menyediakan platform pembelajaran online interaktif yang tetap gratis, sekaligus menyempurnakan kemudahan belajar melalui:
+
+- Penambahan fitur 'QUIZ'
+
+- Penggunaan DNS resmi (rm-fpc.netlify.app) yang terakses secara global.
 
 ## Pengujian
 
