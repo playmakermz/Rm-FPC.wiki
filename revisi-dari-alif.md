@@ -29,7 +29,7 @@ Pertama, menyajikan proyek strategis yang benar-benar bermanfaat bagi masyarakat
 - Memanfaatkan layanan hosting gratis Netlify yang menyediakan fitur lengkap:
 Hosting, keamanan HTTPS, dan pengelolaan Domain Name System (DNS).
 
-Kedua, melanjutkan visi proyek pendahulu bernama "Warkop Website"—sebuah repositori pembelajaran di GitHub berisi materi lengkap untuk memandu pengguna mempelajari pemrograman hingga mampu membuat website sendiri. Sebagai sumber materi gratis yang dapat diakses melalui browser (Chrome, Firefox, dll.), "Warkop Website" menjadi fondasi bagi pengembangan FPC. Proyek baru ini mewujudkan kelanjutan idenya dengan menyediakan platform pembelajaran online interaktif yang tetap gratis, sekaligus menyempurnakan kemudahan belajar melalui:
+Kedua, melanjutkan visi proyek pendahulu bernama "Warkop Website"—sebuah repositori pembelajaran di GitHub berisi materi-materi untuk memandu pengguna mempelajari pemrograman hingga mampu membuat website sendiri. Sebagai sumber materi gratis yang dapat diakses melalui browser (Chrome, Firefox, dll.), "Warkop Website" menjadi fondasi bagi pengembangan FPC. Proyek baru ini mewujudkan kelanjutan idenya dengan menyediakan platform pembelajaran online interaktif yang tetap gratis, sekaligus menyempurnakan kemudahan belajar melalui:
 
 - Penambahan fitur 'QUIZ'
 
