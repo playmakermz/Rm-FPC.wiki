@@ -37,4 +37,11 @@ Kedua, melanjutkan visi proyek pendahulu bernama "Warkop Website"—sebuah repos
 
 ## Pengujian
 
+Pada pengujian sistem Free Programming Course(FPC) dengan Vue.js kami menggunakan pendekatan pengujian Black Box. Dimana fokus kami pada waktu yang singkat ini adalah membuat aplikasi website yang dapat dijalankan tanpa ada kendala dan pengujian yang lebih lanjut akan dilakukan oleh pihak Netlify sebagai penyedia layanan hosting. Secara garis besar mengenai pengujian netlify build and deploy, Netlify sebagai penyedia layanan hosting melakukan analisis terhadap setiap baris code yang ada didalam proyek. Tujuan analisis tersebut adalah untuk mencari baris code atau logika yang mungkin akan mengakibatkan bug atau error. Sebagai contoh adalah, image file yang tidak tersedia didalam directory proyek, tetapi ada didalam source code. Jika kita jalankan pada tahap testing maka tidak akan terjadi error, akan tetapi disaat kita melakukan build and deploy ini akan menjadi masalah serius. 
+
+Langkah pengujian kami:
+
+a. Uji Fungsi Normal
+- 
+
 ## hasil testing
